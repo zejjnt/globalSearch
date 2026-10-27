@@ -1,10 +1,15 @@
+/*
+ * Vencord, a Discord client mod
+ * Copyright (c) 2026 Vendicated and contributors
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
 import "./style.css";
 
-import { addChatBarButton, removeChatBarButton, ChatBarButton } from "@api/ChatButtons";
+import { addChatBarButton, ChatBarButton,removeChatBarButton } from "@api/ChatButtons";
 import { definePluginSettings } from "@api/Settings";
-import { Devs } from "@utils/constants";
 import definePlugin, { OptionType } from "@utils/types";
-import { ChannelStore, GuildStore, Modal, openModal, React, RestAPI, UserStore, NavigationRouter, ChannelRouter, MessageActions, TextInput, Button, Timestamp } from "@webpack/common";
+import { Button, ChannelRouter, ChannelStore, GuildStore, MessageActions, Modal, NavigationRouter, openModal, React, RestAPI, TextInput, Timestamp,UserStore } from "@webpack/common";
 
 const SEARCH_ICON = () => (
     <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
@@ -290,7 +295,7 @@ function GlobalSearchModal({ modalProps }: { modalProps: any }) {
 
             const batch = channelsToSearch.slice(i, i + batchSize);
             const batchResults = await Promise.all(
-                batch.map(async (item) => {
+                batch.map(async item => {
                     if (searchCanceled.current) return [] as SearchHit[];
                     if (item.type === "guild") {
                         return searchGuild(item.guildId, query, maxResults);
@@ -590,4 +595,4 @@ export default definePlugin({
 
     },
 
-    _keydownHandler: null as ((e: KeyboardEvent) => void) | null,});
+    _keydownHandler: null as ((e: KeyboardEvent) => void) | null, });
