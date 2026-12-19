@@ -9,8 +9,8 @@ import "./style.css";
 import { addChatBarButton, ChatBarButton,removeChatBarButton } from "@api/ChatButtons";
 import { definePluginSettings } from "@api/Settings";
 import definePlugin, { OptionType } from "@utils/types";
-/* import { Button, ChannelRouter, ChannelStore, GuildStore, MessageActions, Modal, NavigationRouter, openModal, React, RestAPI, TextInput, Timestamp,UserStore } from "@webpack/common"; */
-import { ChannelRouter, ChannelStore, GuildStore, MessageActions, Modal, NavigationRouter, openModal, React, RestAPI, TextInput, Timestamp,UserStore } from "@webpack/common";
+import { Button, ChannelRouter, ChannelStore, GuildStore, MessageActions, Modal, NavigationRouter, openModal, React, RestAPI, TextInput, Timestamp,UserStore } from "@webpack/common";
+/* import { ChannelRouter, ChannelStore, GuildStore, MessageActions, Modal, NavigationRouter, openModal, React, RestAPI, TextInput, Timestamp,UserStore } from "@webpack/common"; */
 
 const SEARCH_ICON = () => (
     <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
